@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "auto_count": 6,
   "total": 13,
   "services": {
@@ -7,13 +7,13 @@
       "month": {
         "value": 449,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "year": {
         "value": 4490,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "trial": {
@@ -25,7 +25,7 @@
       "family": {
         "value": "до 4 аккаунтов, 10 устройств",
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "tariff": "Яндекс Плюс"
@@ -34,13 +34,13 @@
       "month": {
         "value": 990,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "year": {
         "value": 5299,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "trial": {
@@ -52,7 +52,7 @@
       "family": {
         "value": "до 4 аккаунтов, 10 устройств",
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://yandex.ru/support/plus/ru/types"
       },
       "tariff": "Плюс с Амедиатекой и START"
@@ -92,19 +92,19 @@
       "month": {
         "value": 399,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://premier.one/"
       },
       "year": {
         "value": 1799,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://premier.one/"
       },
       "trial": {
         "value": "7 дней за 1 ₽ (в связке PREMIER x RUTUBE)",
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://premier.one/"
       },
       "family": {
@@ -119,7 +119,7 @@
       "month": {
         "value": 399,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://wink.ru/services"
       },
       "year": {
@@ -132,7 +132,7 @@
       "trial": {
         "value": "3 дня бесплатно",
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://wink.ru/services"
       },
       "family": {
@@ -147,13 +147,13 @@
       "month": {
         "value": 499,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://start.ru/legal/subscription_price"
       },
       "year": {
         "value": 2990,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://start.ru/legal/subscription_price"
       },
       "trial": {
@@ -206,7 +206,7 @@
       "month": {
         "value": 599,
         "status": "auto",
-        "checked": "2026-12-10",
+        "checked": "2026-12-11",
         "source": "https://apps.apple.com/ru/app/id695094274",
         "note": "цена встроенной покупки в App Store"
       },
