@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "auto_count": 7,
+  "auto_count": 5,
   "total": 13,
   "services": {
     "yandex-plus": {
@@ -60,21 +60,24 @@
     "ivi": {
       "month": {
         "value": 399,
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://www.ivi.ru/profile/subscriptions"
+        "source": "https://www.ivi.ru/profile/subscriptions",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "year": {
         "value": 2990,
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://www.ivi.ru/profile/subscriptions"
+        "source": "https://www.ivi.ru/profile/subscriptions",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "trial": {
         "value": "30 дней бесплатно",
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://www.ivi.ru/profile/subscriptions"
+        "source": "https://www.ivi.ru/profile/subscriptions",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "family": {
         "value": null,
@@ -82,26 +85,30 @@
         "checked": null,
         "source": null
       },
-      "tariff": "Иви"
+      "tariff": "Иви",
+      "error": "ValueError: invalid literal for int() with base 10: '9.99'"
     },
     "premier": {
       "month": {
         "value": 399,
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://premier.one/"
+        "source": "https://premier.one/",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "year": {
         "value": 1799,
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://premier.one/"
+        "source": "https://premier.one/",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "trial": {
         "value": "7 дней за 1 ₽ (в связке PREMIER x RUTUBE)",
-        "status": "auto",
+        "status": "stale",
         "checked": "2026-12-16",
-        "source": "https://premier.one/"
+        "source": "https://premier.one/",
+        "note": "сейчас собрать не удалось, это последнее известное значение"
       },
       "family": {
         "value": null,
@@ -109,7 +116,8 @@
         "checked": null,
         "source": null
       },
-      "tariff": "PREMIER"
+      "tariff": "PREMIER",
+      "error": "FetchError: HTTPSConnectionPool(host='premier.one', port=443): Read timed out. (read timeout=25)"
     },
     "wink": {
       "month": {
