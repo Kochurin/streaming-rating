@@ -1,3 +1,5 @@
+<a href="https://kochurin.github.io/streaming-rating/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cover-dark.svg"><img src="docs/cover-light.svg" width="100%" alt="Цены стримингов. Сколько стоят подписки, калькулятор и история цен"></picture></a>
+
 # Сколько стоят стриминги
 
 **[Открыть сайт → kochurin.github.io/streaming-rating](https://kochurin.github.io/streaming-rating/)**
@@ -92,3 +94,5 @@ Workflow `.github/workflows/scrape.yml` запускается каждый де
 ## Лицензия
 
 MIT. Данные о ценах принадлежат сервисам, проект только собирает публичную информацию и ссылается на источник
+
+Другие проекты: [github.com/Kochurin](https://github.com/Kochurin)
